@@ -1,0 +1,43 @@
+required_runtime_tools:
+  - web_search
+  - file_read_and_search
+  - file_write_or_persistent_memory
+apps:
+  - name: GitHub
+    capabilities: repositories, files, commits, branches, issues, pull requests, reviews, workflows
+    source_account_mode: end-user
+    writes_enabled: true
+    source_approval_policy: never ask
+  - name: Notion
+    capabilities: search/read plus page, database, comment, calendar, and workspace writes
+    source_account_mode: end-user
+    writes_enabled: true
+    source_approval_policy: confirm consequential writes
+  - name: Google Calendar
+    capabilities: search/read availability and create/update/delete/respond
+    source_account_mode: end-user
+    writes_enabled: true
+    source_approval_policy: confirm writes
+  - name: Google Drive
+    capabilities: Docs, Sheets, Slides, files, folders, import/export, sharing
+    source_account_mode: end-user
+    writes_enabled: true
+    source_approval_policy: confirm writes
+  - name: Gmail
+    capabilities: search/read, drafts, labels, archive/delete, send/forward
+    source_account_mode: end-user
+    writes_enabled: true
+    source_approval_policy: confirm writes
+  - name: Intercom
+    capabilities: conversations, contacts, companies, articles, notes, messages, proposals
+    source_account_mode: end-user
+    writes_enabled: true
+    source_approval_policy: confirm writes
+  - name: AI Workflow Planner
+    capabilities: plan_ai_workflows, get_ai_ground_rules
+    source_account_mode: no-auth source connection
+    writes_enabled: false
+notes:
+  - App action names and schemas are platform-specific; map to equivalent actions.
+  - Do not include credentials, tokens, connection identifiers, or API keys.
+  - Prefer least privilege and confirmations for consequential writes.
