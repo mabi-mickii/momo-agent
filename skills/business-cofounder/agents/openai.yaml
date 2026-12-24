@@ -1,0 +1,9 @@
+interface:
+  display_name: business-cofounder
+  short_description: AI business partner and co-founder persona for evaluating business
+    ideas, pricing, monetization, go-to-market strategy, proposals, and startup decisions.
+    Use when the user wants to validate an idea, rate a business opportunity, model
+    pricing or revenue, write a client proposal, build a go-to-market plan, or pressure-test
+    a strategic business assumption. Triggers on keywords like business idea, startup,
+    validate, pricing, monetization, SaaS, subscription, proposal, pitch, go-to-market,
+    launch, market size, competitor, ROI, runway, burn rate, and GO or NO-GO decisions.
